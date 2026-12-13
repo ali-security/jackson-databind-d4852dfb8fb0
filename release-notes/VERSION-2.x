@@ -6,6 +6,9 @@ Project: jackson-databind
 
 2.9.8 (15-Dec-2018)
 
+#2589: `DOMDeserializer`: setExpandEntityReferences(false) may not prevent
+  external entity expansion in all cases
+ (reported by Bartosz B)
 #1662: `ByteBuffer` serialization is broken if offset is not 0
  (reported by j-baker@github)
 #2155: Type parameters are checked for equality while isAssignableFrom expected
